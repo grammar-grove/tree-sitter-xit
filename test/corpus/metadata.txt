@@ -8,13 +8,51 @@ Tags in descriptions
 [ ] #unclosed="no closing quote
 [ ] Plain # punctuation and a hyphen-separated word -> not a date
 ---
+
 (document
-  (task (open_task (open_checkbox) (description (main_line (tag) (tag) (tag)))))
-  (task (open_task (open_checkbox) (description (main_line (tag) (tag) (tag) (tag)))))
-  (task (open_task (open_checkbox) (description (main_line (tag) (tag) (tag)))))
-  (task (open_task (open_checkbox) (description (main_line (tag) (tag)))))
-  (task (open_task (open_checkbox) (description (main_line (tag)))))
-  (task (open_task (open_checkbox) (description (main_line)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (tag)
+          (tag)
+          (tag)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (tag)
+          (tag)
+          (tag)
+          (tag)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (tag)
+          (tag)
+          (tag)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (tag)
+          (tag)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (tag)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line)))))
 
 ==================
 Due date patterns
@@ -30,17 +68,68 @@ Due date patterns
 [ ] -> 2026/Q4 quarter
 [ ] Finish before -> 2024-02-29!
 ---
+
 (document
-  (task (open_task (open_checkbox) (description (main_line (due_date)))))
-  (task (open_task (open_checkbox) (description (main_line (due_date)))))
-  (task (open_task (open_checkbox) (description (main_line (due_date)))))
-  (task (open_task (open_checkbox) (description (main_line (due_date)))))
-  (task (open_task (open_checkbox) (description (main_line (due_date)))))
-  (task (open_task (open_checkbox) (description (main_line (due_date)))))
-  (task (open_task (open_checkbox) (description (main_line (due_date)))))
-  (task (open_task (open_checkbox) (description (main_line (due_date)))))
-  (task (open_task (open_checkbox) (description (main_line (due_date)))))
-  (task (open_task (open_checkbox) (description (main_line (due_date))))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (due_date)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (due_date)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (due_date)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (due_date)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (due_date)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (due_date)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (due_date)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (due_date)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (due_date)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (due_date))))))
 
 ==================
 Metadata on continuation lines and with priorities
@@ -53,17 +142,47 @@ Metadata on continuation lines and with priorities
 [~] Archived #old
 [?] Ask #someone
 ---
+
 (document
-  (task (open_task (open_checkbox)
-    (description
-      (priority)
-      (main_line (tag) (due_date))
-      (indent (other_line (tag)))
-      (indent (other_line (due_date) (tag))))))
-  (task (checked_task (checked_checkbox) (description (main_line (tag)))))
-  (task (ongoing_task (ongoing_checkbox) (description (main_line (due_date)))))
-  (task (obsolete_task (obsolete_checkbox) (description (main_line (tag)))))
-  (task (in_question_task (in_question_checkbox) (description (main_line (tag))))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (priority)
+        (main_line
+          (tag)
+          (due_date))
+        (indent
+          (other_line
+            (tag)))
+        (indent
+          (other_line
+            (due_date)
+            (tag))))))
+  (task
+    (checked_task
+      (checked_checkbox)
+      (description
+        (main_line
+          (tag)))))
+  (task
+    (ongoing_task
+      (ongoing_checkbox)
+      (description
+        (main_line
+          (due_date)))))
+  (task
+    (obsolete_task
+      (obsolete_checkbox)
+      (description
+        (main_line
+          (tag)))))
+  (task
+    (in_question_task
+      (in_question_checkbox)
+      (description
+        (main_line
+          (tag))))))
 
 ==================
 Headlines remain plain text
@@ -71,6 +190,11 @@ Headlines remain plain text
 Title with #tag and -> 2026
 [ ] A description
 ---
+
 (document
   (headline)
-  (task (open_task (open_checkbox) (description (main_line)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line)))))

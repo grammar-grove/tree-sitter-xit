@@ -18,83 +18,55 @@ Headline2
 [ ] Task 1
 [ ] Task 2
 ---
+
 (document
   (task
     (open_task
       (open_checkbox)
       (description
-        (main_line)
-      )
-    )
-  )
+        (main_line))))
   (task
     (open_task
       (open_checkbox)
       (description
         (main_line)
         (indent
-          (other_line)
-        )
+          (other_line))
         (indent
-          (other_line)
-        )
-      )
-    )
-  )
+          (other_line)))))
   (task
     (open_task
       (open_checkbox)
       (description
-        (main_line)
-      )
-    )
-  )
+        (main_line))))
   (headline)
   (task
     (open_task
       (open_checkbox)
       (description
-        (main_line)
-      )
-    )
-  )
+        (main_line))))
   (task
     (open_task
       (open_checkbox)
       (description
         (main_line)
         (indent
-          (other_line)
-        )
+          (other_line))
         (indent
-          (other_line)
-        )
-      )
-    )
-  )
+          (other_line)))))
   (task
     (open_task
       (open_checkbox)
       (description
-        (main_line)
-      )
-    )
-  )
+        (main_line))))
   (headline)
   (task
     (open_task
       (open_checkbox)
       (description
-        (main_line)
-      )
-    )
-  )
+        (main_line))))
   (task
     (open_task
       (open_checkbox)
       (description
-        (main_line)
-      )
-    )
-  )
-)
+        (main_line)))))
