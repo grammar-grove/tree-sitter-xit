@@ -155,6 +155,52 @@
               }
             },
             {
+              "type": "TOKEN",
+              "content": {
+                "type": "PATTERN",
+                "value": "(\\.+!+\\.|!+\\.+!)[!.]*"
+              }
+            },
+            {
+              "type": "SEQ",
+              "members": [
+                {
+                  "type": "CHOICE",
+                  "members": [
+                    {
+                      "type": "PATTERN",
+                      "value": "!+\\.*"
+                    },
+                    {
+                      "type": "PATTERN",
+                      "value": "\\.+!*"
+                    }
+                  ]
+                },
+                {
+                  "type": "CHOICE",
+                  "members": [
+                    {
+                      "type": "SYMBOL",
+                      "name": "tag"
+                    },
+                    {
+                      "type": "SYMBOL",
+                      "name": "due_date"
+                    },
+                    {
+                      "type": "STRING",
+                      "value": "#"
+                    },
+                    {
+                      "type": "STRING",
+                      "value": "-"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "type": "SYMBOL",
               "name": "tag"
             },

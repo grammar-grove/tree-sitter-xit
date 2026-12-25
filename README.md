@@ -16,6 +16,15 @@ This grammar is consumed by [tree-sitter-language-pack](https://github.com/xberg
 pins it by commit. Versions are GitHub tags and releases; it is not published to any package registry. To release, raise
 `metadata.version` in `tree-sitter.json`: CI tags it once the checks pass on `main`.
 
+## Limitations
+
+- A due date with an impossible month or day (`-> 2022-13-01`) is a `due_date` over its valid leading part (`-> 2022`):
+  the lexer cannot look past the end of a token.
+- A priority preceded by more than one space (`[ ]  ! text`) is text. Changing it would change the tree of files that
+  parse today.
+- Lines the specification does not allow are errors: `[]`, `[*]`, a checkbox with no space after it, a continuation
+  indented by fewer than four spaces.
+
 ## Develop
 
 Install [mise](https://mise.jdx.dev) and a C compiler, then:

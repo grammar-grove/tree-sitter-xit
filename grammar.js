@@ -15,8 +15,18 @@ module.exports = grammar({
     indent: ($) => seq(token(/[ ]{4}/), $.other_line),
     main_line: ($) =>
       seq(
-        // Dots and exclamation marks glued to a word (`.hidden`) are text, not a priority.
-        choice(token(/[^!.\r\n#-][^\r\n#-]*/), token(/[!.]+[^!. \r\n#-][^\r\n#-]*/), $.tag, $.due_date, "#", "-"),
+        // Dots and exclamation marks that are not a priority are text: glued to a word (`.hidden`, `!-`, `.#tag`), or
+        // with dots between or on both sides of the exclamation marks (`.!.`).
+        choice(
+          token(/[^!.\r\n#-][^\r\n#-]*/),
+          token(/[!.]+[^!. \r\n#-][^\r\n#-]*/),
+          token(/(\.+!+\.|!+\.+!)[!.]*/),
+          seq(choice(/!+\.*/, /\.+!*/), choice($.tag, $.due_date, "#", "-")),
+          $.tag,
+          $.due_date,
+          "#",
+          "-",
+        ),
         repeat(choice(token(/[^\r\n#-]+/), $.tag, $.due_date, "#", "-")),
       ),
     other_line: ($) => repeat1(choice(token(/[^\r\n#-]+/), $.tag, $.due_date, "#", "-")),

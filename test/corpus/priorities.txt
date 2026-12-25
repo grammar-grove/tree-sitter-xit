@@ -25,3 +25,53 @@ Priorities
       (description
         (priority)
         (main_line)))))
+
+================================================================================
+Dots on both sides of exclamation marks are text
+================================================================================
+
+[ ] .!. not a priority
+[ ] !.!
+
+--------------------------------------------------------------------------------
+
+(document
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line)))))
+
+================================================================================
+Dots and exclamation marks glued to a tag or a hyphen are text
+================================================================================
+
+[ ] .#tag
+[ ] !-1
+[ ] !!-> 2027-01-20
+
+--------------------------------------------------------------------------------
+
+(document
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (tag)))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line))))
+  (task
+    (open_task
+      (open_checkbox)
+      (description
+        (main_line
+          (due_date))))))
